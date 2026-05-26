@@ -1,0 +1,14 @@
+from pydantic import BaseModel
+
+
+class WatchlistCreate(BaseModel):
+    symbol: str
+
+
+class WatchlistResponse(BaseModel):
+    id: int
+    user_id: int
+    symbol: str
+
+    class Config:
+        from_attributes = True
