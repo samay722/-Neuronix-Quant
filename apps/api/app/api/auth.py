@@ -104,45 +104,4 @@ def login(
         "token_type": "bearer"
     }
 
-
-class GoogleAuthRequest(BaseModel):
-    email: str
-    name: Optional[str] = "Google User"
-    google_id: Optional[str] = None
-
-
-@router.post("/google", response_model=Token)
-def google_login(
-    payload: GoogleAuthRequest,
-    db: Session = Depends(get_db)
-):
-    """
-    Google sign-in — finds or creates a user from their Google email,
-    then returns a real signed JWT so all API calls work normally.
-    In production, verify the Google ID token via Google's public keys first.
-    """
-    user = db.query(User).filter(User.email == payload.email).first()
-
-    if not user:
-        # Auto-create an account for this Google user
-        base_username = payload.email.split("@")[0].replace(".", "_")
-        username = base_username
-        suffix = 1
-        while db.query(User).filter(User.username == username).first():
-            username = f"{base_username}_{suffix}"
-            suffix += 1
-
-        user = User(
-            username=username,
-            email=payload.email,
-            full_name=payload.name,
-            hashed_password=hash_password(
-                f"google_oauth_{payload.email}_nq_locked"
-            )
-        )
-        db.add(user)
-        db.commit()
-        db.refresh(user)
-
-    access_token = create_access_token(data={"sub": user.email})
-    return {"access_token": access_token, "token_type": "bearer"}
+
