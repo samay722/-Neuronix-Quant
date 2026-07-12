@@ -4,19 +4,52 @@
 
 **The AI-Powered Institutional Investment Operating System**
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/samay722/Neurnonix-Quant/ci-cd.yml?style=for-the-badge&logo=github)](https://github.com/samay722/Neurnonix-Quant/actions)
-[![Docker](https://img.shields.io/badge/docker-ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com)
-[![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+<!-- Badges Section -->
+<p align="center">
+  <a href="https://github.com/samay722/Neurnonix-Quant/actions">
+    <img src="https://img.shields.io/github/actions/workflow/status/samay722/Neurnonix-Quant/ci-cd.yml?style=for-the-badge&logo=github" alt="Build Status">
+  </a>
+  <a href="https://www.docker.com/">
+    <img src="https://img.shields.io/badge/docker-ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  </a>
+  <a href="https://fastapi.tiangolo.com">
+    <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI">
+  </a>
+  <a href="https://nextjs.org/">
+    <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js" alt="Next.js">
+  </a>
+  <a href="https://tailwindcss.com/">
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  </a>
+  <a href="https://nodejs.org/">
+    <img src="https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  </a>
+  <a href="https://github.com/samay722/Neurnonix-Quant/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="License">
+  </a>
+</p>
+
+**Neuronix Quant** is a state-of-the-art quantitative research platform designed to bring **Bloomberg-terminal-grade analytics** and **autonomous multi-agent AI workflows** to retail and professional investors. Built with a stunning dark-mode UI, it merges real-time market data with advanced LLM analysis (powered by Groq/Llama-3) to surface insights in milliseconds.
 
 </div>
 
 ---
 
-**Neuronix Quant** is a state-of-the-art quantitative research platform designed to bring **Bloomberg-terminal-grade analytics** and **autonomous multi-agent AI workflows** to retail and professional investors.
+## 📑 Table of Contents
 
-Built with a stunning dark-mode UI, it merges real-time market data with advanced LLM analysis (powered by Groq/Llama-3) to surface insights in milliseconds.
+- [🌟 Core Modules](#-core-modules)
+  - [Real-Time Market Intelligence](#-1-real-time-market-intelligence)
+  - [Advanced AI Agents](#-2-advanced-ai-agents)
+- [🏗 System Architecture](#-system-architecture)
+- [📚 Technical Documentation](#-technical-documentation)
+- [🚀 Quick Start Guide](#-quick-start-guide)
+  - [Requirements](#1-requirements)
+  - [Environment Setup](#2-environment-setup)
+  - [Run Locally (Native)](#3-run-locally-native)
+- [🛡 Security & Enterprise Features](#-security--enterprise-features)
 
 ---
 
@@ -47,7 +80,7 @@ Neuronix is built for speed, scale, and rate-limit resilience.
 - **Data Sources:** yfinance, Polygon.io (optional), Financial Modeling Prep.
 
 <details>
-<summary>📂 View Directory Structure</summary>
+<summary><b>📂 View Directory Structure</b></summary>
 
 ```text
 neuronix-quant/
@@ -92,6 +125,7 @@ Detailed documentation is available in the `docs/` directory:
 ### 1. Requirements
 - Node.js 20+ (for local frontend dev)
 - Python 3.11+ (for local backend dev)
+- Docker & Docker Compose (optional, for containerized deployment)
 
 ### 2. Environment Setup
 
@@ -100,7 +134,9 @@ Clone the repository and set up your environment variables:
 git clone https://github.com/samay722/Neurnonix-Quant.git
 cd Neurnonix-Quant
 
-# You will need to create a .env file with your API keys:
+# Copy the example environment file and add your API keys:
+cp .env.example .env
+# Edit .env to add:
 # GROQ_API_KEY=your_key_here
 # NEXT_PUBLIC_API_URL=http://localhost:8000
 ```
@@ -123,7 +159,8 @@ npm install
 npm run dev
 ```
 
-Visit **http://localhost:3000** to access the terminal.
+Visit **http://localhost:3000** to access the dashboard.
+API docs are available at **http://localhost:8000/docs**.
 
 ---
 
@@ -134,4 +171,6 @@ Visit **http://localhost:3000** to access the terminal.
 - **Automated CI/CD:** Ready for deployment with GitHub Actions pipelines including vulnerability scanning.
 
 ---
-*Built for the future of quantitative analysis by Samay.*
+<div align="center">
+  <i>Built for the future of quantitative analysis by Samay.</i>
+</div>
